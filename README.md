@@ -16,7 +16,7 @@
 
 ## Как запустить
 
-Понадобятся [uv](https://docs.astral.sh/uv/) и [Claude Code](https://claude.com/claude-code) или [OpenCode](https://opencode.ai).
+Понадобятся [uv](https://docs.astral.sh/uv/), [Claude Code](https://claude.com/claude-code) или [OpenCode](https://opencode.ai).
 
 ```bash
 git clone https://github.com/postpunk93/vacancy-hunter.git
